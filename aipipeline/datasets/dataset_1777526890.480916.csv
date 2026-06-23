@@ -1,0 +1,6 @@
+employee_id,first_name,last_name,department,position,salary,hire_date,country
+101,Alice,Smith,Engineering,Software Engineer,95000.0,2020-01-15T00:00:00Z,USA
+102,Bob,Johnson,Human Resources,HR Specialist,65000.5,2018-06-20T00:00:00Z,Canada
+103,Carol,Williams,Marketing,Marketing Manager,88000.75,2019-03-10T00:00:00Z,UK
+104,David,Brown,Sales,Sales Representative,72000.25,2021-09-01T00:00:00Z,Australia
+105,Eve,Davis,Finance,Financial Analyst,78000.0,2017-11-25T00:00:00Z,Germany
